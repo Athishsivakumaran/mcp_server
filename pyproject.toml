@@ -1,0 +1,14 @@
+[project]
+name = "mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deprecated>=1.2.18",
+    "fastmcp>=2.10.6",
+    "google-adk==0.3.0",
+    "mcp[cli]>=1.12.2",
+    "psutil>=7.0.0",
+    "python-mcp>=1.0.1",
+]
